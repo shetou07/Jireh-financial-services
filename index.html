@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jireh Financial Solutions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    section h2 {
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+    .services, .resources {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #ecf0f1;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    .client-portal form {
+      display: flex;
+      flex-direction: column;
+      max-width: 300px;
+      margin: auto;
+    }
+    .client-portal input, .client-portal button {
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .client-portal button {
+      background: #16a085;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    .client-portal button:hover {
+      background: #1abc9c;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jireh Financial Solutions</h1>
+    <p>Your Trusted Partner in Financial Growth</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#resources">Resources</a>
+    <a href="#portal">Client Portal</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Jireh Financial Solutions is dedicated to helping individuals and businesses achieve financial stability and growth. 
+       Our mission is to provide expert guidance and tailored solutions to secure your financial future.</p>
+    <ul>
+      <li>Company Profile</li>
+      <li>Mission & Vision</li>
+      <li>Our Team</li>
+    </ul>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">Financial Advisory</div>
+      <div class="card">Investment Planning</div>
+      <div class="card">Insurance Solutions</div>
+      <div class="card">Tax Consultancy</div>
+      <div class="card">Loans & Mortgages</div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <h2>Resources</h2>
+    <div class="resources">
+      <div class="card">Blog Articles</div>
+      <div class="card">FAQs</div>
+      <div class="card">Guides & Reports</div>
+    </div>
+  </section>
+
+  <section id="portal" class="client-portal">
+    <h2>Client Portal</h2>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@jirehfinance.com</p>
+    <p>Phone: +256 700 000 000</p>
+    <p>Location: Kampala, Uganda</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jireh Financial Solutions | Privacy Policy | Terms of Service</p>
+  </footer>
+
+</body>
+</html>
